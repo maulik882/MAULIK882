@@ -1,13 +1,23 @@
-# Hi there! 👋
+# Hi, I'm Maulik
 
-[![GitHub Streak](https://github-readme-streak-stats-rho-tawny.vercel.app?user=Maulik882&theme=synthwave)](https://git.io/streak-stats)
+I build apps, websites and trading tools, and design them to feel good to use.
+Android, web, UI/UX and fintech, from Gujarat, India.
 
-## Currently Working On
-- 🚀 Quiz App  
-- 🐍 Learning Python and React  
+**[maulikpanchal.com](https://maulikpanchal.com)**
 
-## GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=maulik882&show_icons=true&theme=radical)
+## Apps
 
-## How to Reach Me  
-📧 admin@brandsart.in  
+- **DuoWall** (Android): a live wallpaper that holds two of your pictures. Tap to peek, paint with your finger to swap them. [See my apps](https://maulikpanchal.com)
+
+## Open source
+
+| Project | What it does |
+| --- | --- |
+| [MMM-StockPortfolio](https://github.com/maulik882/MMM-StockPortfolio) | Indian stock portfolio on MagicMirror, fed by Google Sheets |
+| [MMM-EmbyNowPlaying](https://github.com/maulik882/MMM-EmbyNowPlaying) | What's playing on your Emby server |
+| [MMM-EpicFreeGames](https://github.com/maulik882/MMM-EpicFreeGames) | Current free games on the Epic Games Store |
+| [WallberryTheme-Modernized](https://github.com/maulik882/WallberryTheme-Modernized) | The Wallberry theme, optimized for Raspberry Pi |
+
+## Contact
+
+[admin@maulikpanchal.com](mailto:admin@maulikpanchal.com)
